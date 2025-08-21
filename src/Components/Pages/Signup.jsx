@@ -130,9 +130,10 @@ const Signup = () => {
           <option value="patient">Patient</option>
           <option value="family">Family</option>
         </select>
+        <br/>
 
         {serverError && <p className="error">{serverError}</p>}
-
+<br/>
         <button type="submit" disabled={loading}>
           {loading ? "Signing up..." : "Sign Up"}
         </button>

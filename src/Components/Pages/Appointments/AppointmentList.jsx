@@ -3,7 +3,7 @@ import React from 'react';
 const AppointmentList = ({ appointments, onDelete, onComplete }) => {
   return (
     <div>
-      <h3>Appointments</h3>
+      <h3 style={{paddingLeft:"270px",marginBottom:"30px",fontWeight:"bold"}}>Appointments</h3>
       {appointments.length === 0 ? (
         <p style={{ paddingLeft: "50px", color: "brown" }}>No appointments available.</p>
       ) : (
@@ -11,14 +11,16 @@ const AppointmentList = ({ appointments, onDelete, onComplete }) => {
           <div className="animated-card"
             key={a._id}
             style={{
-              border: "1px solid #EAEBD0"  ,
-              backgroundColor: "#AF3E3E",
+              border:"1px solid #AF3E3E",
+              backgroundColor: "#EAEBD0",
               padding: '10px',
               marginBottom: '10px',
               paddingLeft: "50px",
-              color: "#EAEBD0",
-              boxShadow: '0 0 10px rgba(0, 123, 255, 0.5)',
-              opacity: a.completed ? 0.6 : 1, // visually show completed
+              color: "#AF3E3E",
+              marginLeft: "200px",
+              marginRight:"220px",
+              paddingLeft: "80px",
+
             }}
           >
             <p><strong>{a.title}</strong></p>
@@ -27,18 +29,18 @@ const AppointmentList = ({ appointments, onDelete, onComplete }) => {
             <p>Location: {a.location}</p>  {/*  updated here */}
 
             {a.completed ? (
-              <span className="button-28" >Completed</span>
+              <span className="button-62" >Completed</span>
             ) : (
               <>
                 {onDelete && (
-                  <button className="button-28"
+                  <button className="button-62" style={{marginRight:"30px"}}
                     onClick={() => onDelete(a._id)}
                   >
                     Delete
                   </button>
                 )}
                 {onComplete && (
-                  <button className="button-28"
+                  <button className="button-62"
                     onClick={() => onComplete(a._id)}
                   >
                     Complete

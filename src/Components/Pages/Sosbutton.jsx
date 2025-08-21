@@ -3,8 +3,12 @@ import Footer from '../Frontend/Footer';
 import Card from 'react-bootstrap/Card';
 import mindfulness from '../../Assets/mindfulness.png';
 import './Sosbutton.css';
+import { NavLink } from 'react-router-dom';
 
 const Sosbutton = () => {
+     const handleClick = () => {
+    console.log("Button clicked!");
+      };
   const [sent, setSent] = useState(false);
   const [loading, setLoading] = useState(false);
 
@@ -47,7 +51,13 @@ const Sosbutton = () => {
   };
 
   return (
+    
     <>
+
+<NavLink to="/dashbord">
+      <button onClick={handleClick}  class="button-52" >Go To Dashboard</button>
+      </NavLink>
+
       <div style={{ textAlign: 'center', padding: '30px', marginTop: "30px" }}>
         <h2 style={{ color: "#AF3E3E", fontWeight: "bold" }}>Emergency SOS</h2>
 

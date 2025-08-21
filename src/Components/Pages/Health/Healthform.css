@@ -13,6 +13,7 @@
 .healthinput1{
     border: 2px solid #dcddb9; 
     color:#AF3E3E;
+    border-radius: 6px;
 }
 .button-28 {
   appearance: none;

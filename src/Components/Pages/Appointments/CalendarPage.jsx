@@ -84,7 +84,7 @@ const CalendarPage = () => {
         Shared Calendar & Appointment
       </h2>
 
-      <div style={{ marginBottom: '10px' }}>
+      <div style={{ marginBottom: '30px' ,paddingLeft:"160px"}}>
         <label style={{ paddingLeft:"20px", fontSize:"20px", color:"#AF3E3E" }}>Select Role:&nbsp;&nbsp;&nbsp;&nbsp;</label>
         <select style={{ border:"1px solid #AF3E3E", color:"#AF3E3E", borderRadius:"2px" }} value={role} onChange={(e) => setRole(e.target.value)}>
           <option style={{ backgroundColor:'#EAEBD0', color:"#AF3E3E" }} value="family">Family Member</option>

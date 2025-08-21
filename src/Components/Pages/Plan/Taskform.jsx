@@ -44,7 +44,7 @@ const TaskForm = ({ onAdd }) => {
         value={title}
         onChange={(e) => setTitle(e.target.value)}
         required
-        style={{ border: '2px solid #EAEBD0', borderRadius: '2px', backgroundColor: '#AF3E3E', color: '#EAEBD0', padding: '8px' }}
+        style={{ border: '2px solid #EAEBD0', borderRadius: '6px', backgroundColor: '#AF3E3E', color: '#EAEBD0', padding: '8px' }}
       />
 
       &nbsp;&nbsp;&nbsp;
@@ -54,7 +54,7 @@ const TaskForm = ({ onAdd }) => {
         value={deadline}
         onChange={(e) => setDeadline(e.target.value)}
         required
-        style={{ border: '2px solid #EAEBD0', borderRadius: '2px', backgroundColor: '#AF3E3E', color: '#EAEBD0', padding: '8px' }}
+        style={{ border: '2px solid #EAEBD0', borderRadius: '6px', backgroundColor: '#AF3E3E', color: '#EAEBD0', padding: '8px' }}
       />
 
       &nbsp;&nbsp;&nbsp;
@@ -62,7 +62,7 @@ const TaskForm = ({ onAdd }) => {
       <select
         value={priority}
         onChange={(e) => setPriority(e.target.value)}
-        style={{ border: '2px solid #EAEBD0', borderRadius: '2px', backgroundColor: '#AF3E3E', color: '#EAEBD0', padding: '8px' }}
+        style={{ border: '2px solid #EAEBD0', borderRadius: '6px', backgroundColor: '#AF3E3E', color: '#EAEBD0', padding: '8px' }}
       >
         <option value="low">Low</option>
         <option value="medium">Medium</option>

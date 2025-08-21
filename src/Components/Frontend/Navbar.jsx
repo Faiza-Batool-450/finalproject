@@ -65,18 +65,7 @@ const Navbar = () => {
               onClick={handleClick}
               
               >
-                Login
-              </NavLink>
-            </li>
-            <li className="nav-item">
-              <NavLink 
-              exact to ='/chatbot'
-              activeClassName = 'active'
-              className='nav-links'
-              onClick={handleClick}
-              
-              >
-                Chatbot
+                Login To Heal Sync
               </NavLink>
             </li>
           </ul>

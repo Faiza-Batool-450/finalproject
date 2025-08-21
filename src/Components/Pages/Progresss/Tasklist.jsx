@@ -88,13 +88,15 @@ const TaskList = () => {
         <p style={{ color: "#AF3E3E",paddingLeft:"52px", backgroundColor:" #EAEBD0",paddingTop:"10px",paddingBottom:'10px',fontWeight:"bold"}}>No tasks yet. Start by adding one.</p>
       ) : (
         tasks.map(task => (
-          <div key={task._id} style={{ display: "flex", justifyContent: "space-between", marginBottom: "10px" }}>
+          <div key={task._id} style={{color: "#AF3E3E", display: "flex", justifyContent: "space-between", marginBottom: "10px" }}>
             <span>{task.title} ({task.priority}) - {task.status}</span>
+            <br/>
             <div>
               {task.status !== "completed" && (
-                <button className="button-28" onClick={() => completeTask(task._id)}>Complete</button>
+                <button  className="button-33" style={{marginBottom:"20px"}} onClick={() => completeTask(task._id)}>Complete</button>
               )}
-              <button className="button-28" onClick={() => deleteTask(task._id)} style={{ marginLeft: "5px" }}>Delete</button>
+              
+              <button  className="button-33"  onClick={() => deleteTask(task._id)} style={{ marginLeft:"30px" }}>Delete</button>
             </div>
           </div>
         ))

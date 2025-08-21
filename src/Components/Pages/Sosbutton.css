@@ -8,6 +8,14 @@
     color: #EAEBD0;
     
 }
+@media (max-width: 900px) {
+  .sos {
+    font-size: 35px;
+    margin: 30px auto;
+    width: 60%;
+    padding-left:160px ;
+  }
+}
 .animated-card {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
   border-radius: 12px;

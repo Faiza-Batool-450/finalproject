@@ -1,9 +1,8 @@
-/* Grid Layout */
 .cards-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 20px;
-  padding: 30px;
+  padding: 10px;
   justify-items: center;
 }
 .main-heading {
@@ -17,18 +16,15 @@
 .main-heading:hover{
   color:#EAEBD0;
 }
-
-/* Flip Scene */
 .flip-scene {
   perspective: 1000px;
   width: 250px;
   height: 200px;
 }
 
-/* Card */
 .flip-card {
   width: 100%;
-  height: 100%;
+  height: 50%;
   position: relative;
   transition: transform 0.8s;
   transform-style: preserve-3d;
@@ -37,18 +33,16 @@
 .flip-scene:hover .flip-card {
   transform: rotateY(180deg);
 }
-
-/* Faces */
 .flip-face {
   position: absolute;
   width: 100%;
-  height: 100%;
+  height: 80%;
   backface-visibility: hidden;
   border-radius: 15px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 20px;
+  font-size: 10px;
   font-weight: bold;
   box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
@@ -78,7 +72,6 @@
   background: #1f6391;
 }
 
-/* Responsive */
 @media (max-width: 900px) {
   .cards-grid {
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));

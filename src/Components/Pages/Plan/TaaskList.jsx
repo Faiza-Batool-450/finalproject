@@ -69,7 +69,7 @@ useEffect(() => {
       <TaskForm onAdd={addTask} />
 
       {tasks.length === 0 ? (
-        <p style={{ paddingLeft: '50px', paddingTop: '20px', color: '#AF3E3E', fontSize: '17px', fontWeight: 'bold' }}>
+        <p style={{ paddingLeft: '100px', paddingTop: '20px', color: '#AF3E3E', fontSize: '17px', fontWeight: 'bold' }}>
           No tasks yet.
         </p>
       ) : (

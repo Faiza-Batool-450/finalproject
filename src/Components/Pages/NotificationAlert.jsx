@@ -5,11 +5,21 @@ import FeaturesPage from "./Notification/FeaturesPage";
 import { ToastContainer } from "react-toastify";
 import Footer from "../Frontend/Footer.jsx";
 import Card from "react-bootstrap/Card";
+import { NavLink } from 'react-router-dom';
 
 const NotificationAlert = () => {
+  const handleClick = () => {
+    console.log("Button clicked!");
+      };
   return (
     <>
       <Navbar />
+
+  <NavLink to="/dashbord">
+      <button onClick={handleClick}  class="button-52" >Go To Dashboard</button>
+      </NavLink>
+
+
       <NotificationsProvider>
         <div style={{ padding: "20px", maxWidth: "700px", margin: "auto" }}>
           <FeaturesPage />

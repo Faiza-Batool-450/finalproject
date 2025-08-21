@@ -1,7 +1,6 @@
 import React from 'react'
 import Footer from '../Frontend/Footer';
 import Herosection from '../Frontend/Herosection';
-import Services from '../Frontend/Services ';
 import Benefits from '../Frontend/Benefits';
 import Advantages from '../Frontend/Advantages';
 import Working from '../Frontend/Working';
@@ -13,7 +12,6 @@ const Home = () => {
   return (
     <>
     <Herosection/>
-   <Services/>
    <Choosen/>
    <Box/>
    <HelpSection/>

@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { loginUser } from "../../utils/authService";
 import './Logging.css';
-import Navbar  from '../Frontend/Navbar';
 import { FaFacebookF } from "react-icons/fa";
 import { CiTwitter } from "react-icons/ci";
 import { FaGoogle } from "react-icons/fa";
@@ -33,7 +32,6 @@ const LoggingPatient = () => {
 
   return (
     <>
-      <Navbar />
      <div className="login-container">
         <form onSubmit={handleSubmit} className="login-form">
           <h2>Patient Login</h2>

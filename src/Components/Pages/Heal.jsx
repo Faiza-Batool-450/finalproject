@@ -1,13 +1,21 @@
 import React from 'react'
 import Navbar from '../Frontend/Navbar.jsx'
 import Card from 'react-bootstrap/Card';
+import './Heal.css'
+import { NavLink } from 'react-router-dom';
 
 const Heal = () => {
+   const handleClick = () => {
+    console.log("Button clicked!");
+      };
   return (
     <>
    
       <Navbar/>
   
+  <NavLink to="/dashbord">
+      <button onClick={handleClick}  class="button-52" >Go To Dashboard</button>
+      </NavLink>
     <div className="about-container">
       <h2 className="about-heading">Care That Feels Like Home</h2>
       <p className="about-subtext">
@@ -69,6 +77,20 @@ const Heal = () => {
         </Card>
       </div>
     </div>
+    <div className="bottom">
+       <h2 className="bottomh">Heal Sync</h2>
+    
+      <a href="/" className="bottoma1" >Home</a>
+      <a href="/benefits" className="bottoma2">About</a>
+      <a href="/advantage" className="bottoma3">Advantages</a>
+      <a href="/login" className="bottom4">Login</a>
+   
+      
+    </div>
+    <div className="bar">
+    <p>© Created by</p>
+    <p>All rights Reserved</p>
+   </div> 
 
 
     </>

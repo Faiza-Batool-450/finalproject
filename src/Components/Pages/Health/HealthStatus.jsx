@@ -3,9 +3,9 @@ import React from 'react';
 const HealthStatus = ({ records }) => {
   if (records.length === 0) {
     return (
-      <div style={{ backgroundColor: "#EAEBD0", padding: "10px" }}>
-        <h3>Health Status</h3>
-        <p style={{ color: "brown" }}>No records yet.</p>
+      <div style={{ backgroundColor: "#EAEBD0", padding: "10px"}}>
+        <h3 style={{fontWeight:"bold"}} >Health Status</h3>
+        <p style={{ color: "brown",paddingLeft:"55px" }}>No records yet.</p>
       </div>
     );
   }
@@ -14,11 +14,16 @@ const HealthStatus = ({ records }) => {
 
   return (
   <div style={{ backgroundColor: "#EAEBD0", padding: "10px" }}>
-      <h3 style={{ color: "#AF3E3E" }}>Latest Health Status</h3>
-      <p>BP: {latest.systolic}/{latest.diastolic} mmHg</p>
+      <h3 style={{ color: "#AF3E3E" ,fontWeight:"bold"}}>Latest Health Status</h3>
+      <div style={{color: "#EAEBD0",border: '2px solid #EAEBD0',
+              backgroundColor: "#AF3E3E",
+              borderRadius:"6px",  paddingLeft:"55px"}}>
+      <p>Systolic: {latest.systolic} mmHg</p>
+      <p>Diastolic: {latest.diastolic} mmHg</p>
       <p>Weight: {latest.weight} kg</p>
       <p>Glucose: {latest.glucose} mg/dL</p>
       <p>Date: {latest.date}</p>
+      </div>
     </div>
   );
 };

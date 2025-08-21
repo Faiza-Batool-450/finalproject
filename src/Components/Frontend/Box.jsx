@@ -11,7 +11,7 @@ const Box = () => {
     },
     {
       number: "2",
-      heading: "Medication Alerts",
+      heading: "Calendar  Alerts",
       text: "Never miss a dose scheduled reminders and adherence tracking."
     },
     {
