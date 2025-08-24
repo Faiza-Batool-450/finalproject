@@ -24,6 +24,11 @@
   background-color:#AF3E3E;
   color:#EAEBD0;
   padding-bottom:8px;
+  outline: none;
+}
+.fi:focus {
+  border-color: #D46A6A;     
+  box-shadow: 0 0 6px rgba(175, 62, 62, 0.6);
 }
 .fl{
   padding-left:20px;
@@ -35,8 +40,13 @@
   border-radius:6px;
   background-color:#AF3E3E;
   color:#EAEBD0;
-  padding-bottom:8px
+  padding-bottom:8px;
+  outline: none;
 } 
+.fo:focus {
+  border-color: #D46A6A;     
+  box-shadow: 0 0 6px rgba(175, 62, 62, 0.6);
+}
 .fd{
   padding-left:20px;
   margin:7px;
@@ -48,19 +58,29 @@
   background-color:#AF3E3E;
   color:#EAEBD0;
   padding-bottom:8px;
+  outline: none;
+}
+.fj:focus {
+  border-color: #D46A6A;     
+  box-shadow: 0 0 6px rgba(175, 62, 62, 0.6);
 }
 .fk{
   padding-left:20px;
   margin:7px;
   color:#AF3E3E;
 }
-.ft{
+.ft{ 
   border:2px solid #EAEBD0;
   border-radius:6px;
   background-color:#AF3E3E;
   color:#EAEBD0;
   padding-bottom:8px;
+   outline: none; 
 } 
+.ft:focus {
+  border-color: #D46A6A;     
+  box-shadow: 0 0 6px rgba(175, 62, 62, 0.6);
+}
 .button-62 {
   background: linear-gradient(to bottom right, #EF4765, #FF9A5A);
   border: 0;

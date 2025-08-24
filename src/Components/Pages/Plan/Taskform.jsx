@@ -41,10 +41,10 @@ const TaskForm = ({ onAdd }) => {
       <input
         type="text"
         placeholder="Task title"
+        className="trd"
         value={title}
         onChange={(e) => setTitle(e.target.value)}
         required
-        style={{ border: '2px solid #EAEBD0', borderRadius: '6px', backgroundColor: '#AF3E3E', color: '#EAEBD0', padding: '8px' }}
       />
 
       &nbsp;&nbsp;&nbsp;
@@ -52,9 +52,10 @@ const TaskForm = ({ onAdd }) => {
       <input
         type="date"
         value={deadline}
+        className="trd"
         onChange={(e) => setDeadline(e.target.value)}
         required
-        style={{ border: '2px solid #EAEBD0', borderRadius: '6px', backgroundColor: '#AF3E3E', color: '#EAEBD0', padding: '8px' }}
+      
       />
 
       &nbsp;&nbsp;&nbsp;
@@ -62,7 +63,7 @@ const TaskForm = ({ onAdd }) => {
       <select
         value={priority}
         onChange={(e) => setPriority(e.target.value)}
-        style={{ border: '2px solid #EAEBD0', borderRadius: '6px', backgroundColor: '#AF3E3E', color: '#EAEBD0', padding: '8px' }}
+        className="trg"
       >
         <option value="low">Low</option>
         <option value="medium">Medium</option>

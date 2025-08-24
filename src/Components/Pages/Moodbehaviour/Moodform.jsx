@@ -67,15 +67,9 @@ const Moodform = ({ onAdd }) => {
         placeholder="Add notes (optional)..."
         value={note}
         onChange={(e) => setNote(e.target.value)}
+        className="moodselect"
         rows="3"
-        style={{
-          display: 'block',
-          marginTop: '20px',
-          width: '100%',
-          borderRadius: "7px",
-          color: '#AF3E3E',
-          border: "2px solid #EAEBD0 "
-        }}
+       
       />
 
       <button className="button-28" type="submit" style={{ marginTop: '19px' }}>

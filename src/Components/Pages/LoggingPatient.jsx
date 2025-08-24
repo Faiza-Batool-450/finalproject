@@ -57,19 +57,6 @@ const LoggingPatient = () => {
           <button type="submit">Login</button>
           <a className='aa' style={{ paddingLeft: "120px" }} href="/Sign">Sign up</a>
 
-          <div className="col" style={{ paddingLeft: "10px" }}>
-            <a href="#" style={{ border: "1px solid #EAEBD0", color: "white" }} className="fb btn">
-              <FaFacebookF /> Login with Facebook
-            </a>
-            <br /><br />
-            <a href="#" style={{ border: "1px solid #EAEBD0", color: "white" }} className="twitter btn">
-              <CiTwitter /> Login with Twitter
-            </a>
-            <br /><br />
-            <a href="#" style={{ border: "1px solid #EAEBD0", color: "white" }} className="google btn">
-              <FaGoogle /> Login with Google
-            </a>
-          </div>
         </form>
       </div>
     </>

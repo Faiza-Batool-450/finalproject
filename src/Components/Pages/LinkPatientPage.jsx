@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import axios from 'axios';
+import { Outlet } from 'react-router-dom';
 
 const LinkPatientPage = () => {
   const [patientEmail, setPatientEmail] = useState('');
@@ -53,7 +54,9 @@ const LinkPatientPage = () => {
     padding: "10px",
     marginBottom: "10px",
     border: "1px solid #AF3E3E",
-    borderRadius: "5px"
+    borderRadius: "5px",
+    outline:"none",
+    color:"#AF3E3E"
   };
 
   const buttonStyle = {

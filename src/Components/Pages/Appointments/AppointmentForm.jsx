@@ -56,7 +56,7 @@ const AppointmentForm = ({ onAdd }) => {
       <div className="fk" >
         <label>Time:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
         <input 
-          type="time" className="ft"    
+          type="time" className="ft"     
           name="time" 
           value={form.time} 
           onChange={handleChange} 

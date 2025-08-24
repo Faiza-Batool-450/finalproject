@@ -3,7 +3,7 @@ import React from 'react';
 const HealthLog = ({ records }) => {
   return (
    <div style={{ backgroundColor: "#EAEBD0", padding: "10px" }}>
-      <h3 style={{fontWeight:"bold"}}>Health Log</h3>
+      <h3 style={{fontWeight:"bold",paddingLeft:"55px",color:"#AF3E3E"}}>Health Log</h3>
       {records.length === 0 ? (
         <p style={{ color: "#AF3E3E",paddingLeft:"55px" }}>No records yet.</p>
       ) : (

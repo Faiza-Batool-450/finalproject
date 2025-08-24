@@ -56,6 +56,82 @@
   background: transparent !important;
   box-shadow: none !important;
 }
+.bottomh {
+  margin-bottom: 20px;
+  margin-left: 50px;
+  color: #AF3E3E;
+}
+
+.bottoma1 {
+  text-decoration: none;
+  padding-left: 400px;
+  font-size: 20px;
+  padding-top: 5px;
+  color: #AF3E3E;
+}
+
+.bottoma2 {
+  text-decoration: none;
+  font-size: 20px;
+  padding-top: 5px;
+  color: #AF3E3E;
+}
+.bottoma3 {
+  text-decoration: none;
+  font-size: 20px;
+  padding-top: 5px;
+  color: #AF3E3E;
+}
+
+.bottom4 {
+  text-decoration: none;
+  font-size: 20px;
+  padding-top: 5px;
+  color: #AF3E3E;
+}
+
+.bottom {
+  padding-top: 50px;
+  display: flex;
+  gap: 33px;
+}
+.bar {
+  display: flex;
+  gap: 46rem;
+  padding-left: 49px;
+  font-size: 0.8rem;
+  border-top: 1px solid skyblue;
+  color: #AF3E3E;
+  margin-top: 10px;
+  padding-bottom: 10px;
+}
+@media (max-width: 900px) {
+  .bottom {
+    flex-direction: column;  /* vertical ho jayega */
+    gap: 15px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .bottomh {
+    margin-left: 0; /* left margin hata diya */
+    font-size: 1.5rem;
+  }
+
+  .bottoma1,
+  .bottoma2,
+  .bottoma3,
+  .bottom4 {
+    font-size: 18px;
+    padding-left: 0; /* 400px padding hat gayi */
+  }
+ .bar {
+    flex-direction: column;  /* text ek niche ek aa jayega */
+    gap: 5px;
+    text-align: center;
+    padding-left: 0; /* center align */
+  }
+}
 
 /* Responsiveness */
 @media (max-width: 900px) {

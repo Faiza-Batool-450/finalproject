@@ -13,7 +13,6 @@ const Services = () => {
     { title: "Mood Behaviour", buttonText: "View More", path: "/mood" },
     { title: "Appointment", buttonText: "View More", path: "/calender" },
   ];
-
   return (
     <div className="services-section">
       <h2 className="main-heading">Heal Sync Features</h2>

@@ -1,3 +1,16 @@
+.moodselect{
+   display: block;
+   margin-top: 20px;
+   width: 100%;
+   border-radius: 7px;
+   color:#AF3E3E;
+   border: 2px solid #EAEBD0;
+   outline: none;
+}
+.moodselect:focus {
+  border-color: #D46A6A;     
+  box-shadow: 0 0 6px rgba(175, 62, 62, 0.6);
+}
 .button-28 {
  appearance: none;
   background-color: transparent;

@@ -96,10 +96,8 @@ const router = createBrowserRouter([
   { path: "/button", element: <><Navbar/><Button/></> },
   { 
     path: "/dashbord", 
-    element:<div> 
-      <Navbar/>
-      <Dashboard/>
-      </div>,
+    element:
+      <Dashboard/>,
        },
   { path: "/task", element: <Task/>, children: [{ path: "taasklist", element: <TaaskList/> }] },
   { path: "/progress", element: <Progress/>, children: [{ path: "tasklist", element: <TaskList/> }] },

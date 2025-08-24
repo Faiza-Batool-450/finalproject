@@ -30,11 +30,11 @@ const HealthForm = ({ onAdd }) => {
         <input className="healthinput1" type="number" name="diastolic" value={form.diastolic} onChange={handleChange} required  />
       </div>
       <div className="healthdiv1" >
-        <label className="healthlabel1" >Weight (kg):&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <label className="healthlabel1" >Weight (kg):&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
         <input className="healthinput1" type="number" name="weight" value={form.weight} onChange={handleChange} required  />
       </div>
       <div className="healthdiv1"  >
-        <label className="healthlabel1" >Glucose (mg/dL):&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+        <label className="healthlabel1" >Glucose (mg/dL):&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
         <input className="healthinput1" type="number" name="glucose" value={form.glucose} onChange={handleChange} required/>
       </div>
       <button type="submit" className="button-28" style={{ marginTop: '30px', marginLeft: "35px" }}>Add Record</button>
