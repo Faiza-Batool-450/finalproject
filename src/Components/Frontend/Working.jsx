@@ -17,9 +17,9 @@ const Working = () => {
         <p className="pa" >How it works</p>
        </div>
        <div className="worksimg" >
-        <img className="iyu" src={computer}/>
-        <img  className="iop"  src={rpa}/>
-        <img  className="ikl" src={technology}/>
+        <img className="iyu" src={computer} alt=''/>
+        <img  className="iop"  src={rpa} alt=''/>
+        <img  className="ikl" src={technology} alt=''/>
        </div>
        <div className="worksss">
        <div>
@@ -28,7 +28,7 @@ const Working = () => {
        </div>
        <div>
         <h5 className="hy" >Personalize your plan</h5>
-        
+      
        </div>
        <div>
         <h5 className="hg">Select your support provider</h5>

@@ -8,7 +8,7 @@
 }
 .cea{
     width: 56rem;
-    height:33rem;
+    height:36rem;
 }
 .hj{
     padding-left:145px ;
@@ -20,6 +20,7 @@
     padding-left:370px;
     font-size:20px;
     padding-top:20px;
+    color: #AF3E3E;
 }
 .iyu{
     margin-left:90px;
@@ -44,6 +45,7 @@
     padding-left:60px;
     font-weight:bold;
     color:#AF3E3E;
+
 }
 .hg{
     padding-top:20px;
@@ -64,11 +66,13 @@
     width: 13rem;
     border:none;
     color:#AF3E3E;
+    padding-left: 15px;
 }
 .bhj{
     width: 13rem;
     border:none;
     color:#AF3E3E;
+    margin-left: 25px;
 }
 .worksimg img{
     width: 90px; 

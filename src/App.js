@@ -35,6 +35,8 @@ import Location from './Components/Pages/Locations/Location';
 
 import ErrorBoundary from "./Components/ErrorBoundary";
 import RouteError from "./Components/RouteError";
+import Benefits from "./Components/Frontend/Benefits";
+import Advantages from "./Components/Frontend/Advantages";
 
 // Context
 //import { NotificationsProvider } from './Components/Pages/Notification/NotificationContext';
@@ -45,7 +47,15 @@ const router = createBrowserRouter([
   { path: "/footer", element: <><Navbar/><Footer/></> },
   { path: "/heal", element: <Heal/> },
   { path:"/resourcecenter", element:<Resource/> },
-
+  {path:"/benefits",element:
+  <div>
+  <Navbar/>,
+  <Benefits/>,
+  <Footer/>,
+  </div>},
+   { path:"/advantage", element:
+  <div>
+    <Navbar/>,<Advantages/>,<Footer/>,</div>},
   {
     path: "/location",
     element: (

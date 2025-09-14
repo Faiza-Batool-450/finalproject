@@ -3,7 +3,7 @@ import React from 'react';
 const AppointmentList = ({ appointments, onDelete, onComplete }) => {
   return (
     <div>
-      <h3 style={{paddingLeft:"270px",marginBottom:"30px",fontWeight:"bold"}}>Appointments</h3>
+      <h3 style={{paddingLeft:"270px",marginBottom:"30px",fontWeight:"bold",color:"#AF3E3E"}}>Appointments</h3>
       {appointments.length === 0 ? (
         <p style={{ paddingLeft: "50px", color: "brown" }}>No appointments available.</p>
       ) : (

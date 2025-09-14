@@ -16,7 +16,12 @@ const Login = () => {
         <Card.Title className='p'>Family Member</Card.Title>
        
       
-         <Button  href="/logging"   className='bw' variant="danger"  > Log In</Button>
+         <Button href="/logging"   className='bw' variant="danger"  
+  onClick={() => localStorage.setItem("isLoggedIn", "true")} 
+>
+  Log In
+</Button>
+
       
            
       </Card.Body>

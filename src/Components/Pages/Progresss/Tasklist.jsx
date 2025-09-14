@@ -83,7 +83,7 @@ const TaskList = () => {
 
       <hr style={{ margin: '20px 0' }} />
 
-      <h3 style={{ marginTop: '30px', backgroundColor:" #EAEBD0",paddingBottom:"10px",fontWeight:"bold" }}>All Tasks</h3>
+      <h3 style={{ marginTop: '30px', backgroundColor:" #EAEBD0",paddingBottom:"10px",fontWeight:"bold",color:"#AF3E3E" }}>All Tasks</h3>
       {tasks.length === 0 ? (
         <p style={{ color: "#AF3E3E",paddingLeft:"52px", backgroundColor:" #EAEBD0",paddingTop:"10px",paddingBottom:'10px',fontWeight:"bold"}}>No tasks yet. Start by adding one.</p>
       ) : (

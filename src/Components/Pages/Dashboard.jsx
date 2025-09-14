@@ -90,7 +90,7 @@ const Dashboard = () => {
 
             <div className="cardsssss">
               <FaSmile className="card-iconssss" />
-              <h3>Mood Behaviour & Traking</h3>
+              <h3>Mood Behaviour & Tracking</h3>
               <p>Monitor daily emotional changes for better care</p>
             </div>
 

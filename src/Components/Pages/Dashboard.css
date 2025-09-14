@@ -51,10 +51,7 @@
   transition: background 0.2s;
   font-size: 16px;
 }
-.sidebarrrrrr a:hover,li:hover{
-  background-color: #AF3E3E;
-  color:#EAEBD0;
-}
+
 
 .sidebarrrrrr  ul li span {
   display: inline-block;
@@ -126,22 +123,11 @@
   box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s, box-shadow 0.2s;
   text-align: center;
- background: linear-gradient(270deg, #AF3E3E, #7B2C2C, #D46A6A, #AF3E3E);
+ background:  #AF3E3E;
   background-size: 500% 500%;
 
-  animation: afGradient 8s ease infinite;
 }
-@keyframes afGradient {
-  0% {
-    background-position: 0% 50%;
-  }
-  50% {
-    background-position: 100% 50%;
-  }
-  100% {
-    background-position: 0% 50%;
-  }
-}
+
 .cardsssss:hover {
   transform: translateY(-5px);
   box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.2);
@@ -157,7 +143,7 @@
 
 .card-iconssss:hover{
   transform: scale(1.2);
-  color: #AF3E3E;
+  color: #EAEBD0;
 }
 @keyframes pulse {
  0%   { transform: scale(1); }
